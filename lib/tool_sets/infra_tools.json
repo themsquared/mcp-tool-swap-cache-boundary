@@ -1,0 +1,1565 @@
+{
+  "domain": "infra",
+  "tools": [
+    {
+      "name": "infra_tool_0",
+      "description": "Perform operation 0 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 0"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_1",
+      "description": "Perform operation 1 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 1"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_2",
+      "description": "Perform operation 2 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 2"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_3",
+      "description": "Perform operation 3 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 3"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_4",
+      "description": "Perform operation 4 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 4"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_5",
+      "description": "Perform operation 5 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 5"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_6",
+      "description": "Perform operation 6 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 6"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_7",
+      "description": "Perform operation 7 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 7"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_8",
+      "description": "Perform operation 8 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 8"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_9",
+      "description": "Perform operation 9 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 9"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_10",
+      "description": "Perform operation 10 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 10"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_11",
+      "description": "Perform operation 11 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 11"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_12",
+      "description": "Perform operation 12 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 12"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_13",
+      "description": "Perform operation 13 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 13"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_14",
+      "description": "Perform operation 14 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 14"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_15",
+      "description": "Perform operation 15 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 15"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_16",
+      "description": "Perform operation 16 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 16"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_17",
+      "description": "Perform operation 17 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 17"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_18",
+      "description": "Perform operation 18 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 18"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_19",
+      "description": "Perform operation 19 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 19"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_20",
+      "description": "Perform operation 20 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 20"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_21",
+      "description": "Perform operation 21 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 21"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_22",
+      "description": "Perform operation 22 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 22"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_23",
+      "description": "Perform operation 23 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 23"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_24",
+      "description": "Perform operation 24 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 24"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_25",
+      "description": "Perform operation 25 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 25"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_26",
+      "description": "Perform operation 26 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 26"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_27",
+      "description": "Perform operation 27 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 27"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_28",
+      "description": "Perform operation 28 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 28"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_29",
+      "description": "Perform operation 29 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 29"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_30",
+      "description": "Perform operation 30 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 30"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_31",
+      "description": "Perform operation 31 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 31"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_32",
+      "description": "Perform operation 32 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 32"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_33",
+      "description": "Perform operation 33 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 33"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_34",
+      "description": "Perform operation 34 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 34"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_35",
+      "description": "Perform operation 35 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 35"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_36",
+      "description": "Perform operation 36 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 36"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_37",
+      "description": "Perform operation 37 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 37"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_38",
+      "description": "Perform operation 38 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 38"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_39",
+      "description": "Perform operation 39 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 39"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_40",
+      "description": "Perform operation 40 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 40"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_41",
+      "description": "Perform operation 41 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 41"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_42",
+      "description": "Perform operation 42 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 42"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_43",
+      "description": "Perform operation 43 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 43"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_44",
+      "description": "Perform operation 44 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 44"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_45",
+      "description": "Perform operation 45 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 45"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_46",
+      "description": "Perform operation 46 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 46"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_47",
+      "description": "Perform operation 47 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 47"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_48",
+      "description": "Perform operation 48 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 48"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_49",
+      "description": "Perform operation 49 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 49"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_50",
+      "description": "Perform operation 50 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 50"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_51",
+      "description": "Perform operation 51 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 51"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_52",
+      "description": "Perform operation 52 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 52"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_53",
+      "description": "Perform operation 53 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 53"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_54",
+      "description": "Perform operation 54 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 54"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_55",
+      "description": "Perform operation 55 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 55"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_56",
+      "description": "Perform operation 56 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 56"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_57",
+      "description": "Perform operation 57 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 57"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_58",
+      "description": "Perform operation 58 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 58"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "infra_tool_59",
+      "description": "Perform operation 59 in the infra domain. Accepts structured input and returns a structured result object with status, data, and an optional error field. Used for infra workflows that need deterministic, auditable calls.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The infra query string for operation 59"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max results to return",
+            "default": 10
+          },
+          "filters": {
+            "type": "object",
+            "description": "Optional filter map",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    }
+  ]
+}
